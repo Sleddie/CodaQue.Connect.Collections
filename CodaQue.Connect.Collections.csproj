@@ -11,7 +11,7 @@
 	  <GenerateDocumentationFile>True</GenerateDocumentationFile>
 	  <PackageLicenseExpression>MIT</PackageLicenseExpression>
 	  <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
-	  <PackageProjectUrl>https://github.com/Sleddie/CodaQue.Connect.Collections</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Sleddie/CodaQue.Connect.Collections</RepositoryUrl>
 	  <PackageReleaseNotes># v1.0.2
 Added .NET 10.0 as target framework.</PackageReleaseNotes>
 	  <PackageTags>codaque;sql;query;database-config;collection</PackageTags>
